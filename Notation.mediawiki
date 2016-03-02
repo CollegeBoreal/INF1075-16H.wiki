@@ -2,18 +2,18 @@
 
 https://en.wikipedia.org/wiki/Academic_grading_in_Canada#Ontario
 
-*A (Level 4, beyond government standards) 80% and above
-*B (Level 3, at government standards) 70-79%
-*C (Level 2, approaching government standards) 60-69%
-*D (Level 1, well below government standards) 50-59%
-*R (Remedial standards-used in elementary schools), or F (Failing standards-used in high schools), below 50%.
+*A (Niveau 4, au dessus du niveau requis par le gouvernement) 80% et au dessus
+*B (Niveau 3, au niveau requis par le gouvernement) 70-79%
+*C (Niveau 2, approchant le niveau requis par le gouvernement) 60-69%
+*D (Niveau 1, bien au dessous du niveau requis par le gouvernement) 50-59%
+*F (n'atteint pas le niveau requis par le gouvernement), au dessous de 50%.
 
 {| class="wikitable"
-! Prior to<br>September 2010<ref>http://www.cimea.it/files/fileusers/Chapter%202_MCL.pdf#page=16</ref> !! Beginning in<br>September 2010<ref>http://www.edu.gov.on.ca/eng/policyfunding/growsuccess.pdf#page=46</ref>
+! Avant<br>Septembre 2010<ref>http://www.cimea.it/files/fileusers/Chapter%202_MCL.pdf#page=16</ref> !! À partir de <br>Septembre 2010<ref>http://www.edu.gov.on.ca/eng/policyfunding/growsuccess.pdf#page=46</ref>
 |-
 |
 {| class="wikitable"
-! Letter !! Percent
+! Lettre !! Pourcentage
 |-
 | A+ || 90% - 100%
 |-
@@ -43,7 +43,7 @@ https://en.wikipedia.org/wiki/Academic_grading_in_Canada#Ontario
 |}
 |
 {| class="wikitable"
-! Letter !! Percent
+! Lettre !! Pourcentage
 |-
 | A+ || 95% - 100%
 |-
