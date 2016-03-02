@@ -1,0 +1,73 @@
+===[[Ontario]]===
+
+*A (Level 4, beyond government standards) 80% and above
+*B (Level 3, at government standards) 70-79%
+*C (Level 2, approaching government standards) 60-69%
+*D (Level 1, well below government standards) 50-59%
+*R (Remedial standards-used in elementary schools), or F (Failing standards-used in high schools), below 50%.
+
+{| class="wikitable"
+! Prior to<br>September 2010<ref>http://www.cimea.it/files/fileusers/Chapter%202_MCL.pdf#page=16</ref> !! Beginning in<br>September 2010<ref>http://www.edu.gov.on.ca/eng/policyfunding/growsuccess.pdf#page=46</ref>
+|-
+|
+{| class="wikitable"
+! Letter !! Percent
+|-
+| A+ || 90% - 100%
+|-
+| A || 85% - 89%
+|-
+| A- || 80% - 84%
+|-
+| B+ || 77% - 79%
+|-
+| B || 73% - 76%
+|-
+| B- || 70% - 72%
+|-
+| C+ || 67% - 69%
+|-
+| C || 63% - 66%
+|-
+| C- || 60% - 62%
+|-
+| D+ || 57% - 59%
+|-
+| D || 53% - 56%
+|-
+| D- || 50% - 52%
+|-
+| F || 0% - 49%
+|}
+|
+{| class="wikitable"
+! Letter !! Percent
+|-
+| A+ || 95% - 100%
+|-
+| A || 87% - 94%
+|-
+| A- || 80% - 86%
+|-
+| B+ || 77% - 79%
+|-
+| B || 73% - 76%
+|-
+| B- || 70% - 72%
+|-
+| C+ || 65% - 69%
+|-
+| C || 63% - 64%
+|-
+| C- || 60% - 62%
+|-
+| D+ || 57% - 59%
+|-
+| D || 53% - 56%
+|-
+| D- || 50% - 52%
+|-
+| F || 0% - 49%
+|}
+|}
+
